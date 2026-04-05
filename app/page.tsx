@@ -104,7 +104,36 @@ export default function Home() {
             </div>
           </div>
 
-          
+          {/* PROYECTOS */}
+          <div className="bg-white/80 backdrop-blur-md rounded-3xl shadow-lg p-6 border border-gray-200 hover:scale-[1.01] transition">
+            <h2 className="text-lg font-semibold mb-3 text-blue-700">Proyectos</h2>
+
+            <ul className="space-y-2 text-gray-700">
+              <li>• Sistema de matrices en Java</li>
+              <li>• Página web con HTML y CSS</li>
+              <li>• Aplicaciones de lógica de programación</li>
+            </ul>
+          </div>
+
+          {/* REFERENCIAS */}
+          <div className="bg-white/80 backdrop-blur-md rounded-3xl shadow-lg p-6 border border-gray-200 hover:scale-[1.01] transition">
+            <h2 className="text-lg font-semibold mb-4 text-blue-700">Referencias</h2>
+
+            <div className="space-y-4 text-gray-700">
+              <div>
+                <p className="font-medium">Gabriela Sierra Londoño</p>
+                <p className="text-sm text-gray-500">Referencia personal</p>
+                <p>📞 322 223 8856</p>
+              </div>
+
+              <div>
+                <p className="font-medium">Sergio Sanchez Liberato</p>
+                <p className="text-sm text-gray-500">Referencia personal</p>
+                <p>📞 320 824 1251</p>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </main>
