@@ -16,7 +16,7 @@ export default function Home() {
         <div className="bg-white/80 backdrop-blur-md rounded-3xl shadow-xl p-6 flex flex-col items-center text-center border border-gray-200">
 
           <img
-            src="/foto.png"
+            src="/foto.jpg"
             alt="Foto"
             className="w-32 h-32 rounded-full object-cover shadow-lg border-4 border-blue-200"
           />
